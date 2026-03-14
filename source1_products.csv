@@ -1,0 +1,73 @@
+product_id,product_name,category,sub_category,fabric_type,color,size_code,unit_cost,unit_price,brand,is_active
+PRD-1001,Men T-Shirt XS,T-Shirt,Men,Cotton,Green,XS,1259.14,1787.99,UrbanWear,Y
+PRD-1002,Men T-Shirt S,T-Shirt,Men,Cotton,Yellow,S,634.82,1262.77,FashionX,Y
+PRD-1003,Men T-Shirt M,T-Shirt,Men,Cotton,Blue,M,1185.74,1690.18,UrbanWear,Y
+PRD-1004,Men T-Shirt L,T-Shirt,Men,Cotton,Yellow,L,648.99,1221.15,UrbanWear,Y
+PRD-1005,Men T-Shirt XL,T-Shirt,Men,Cotton,Grey,XL,1374.03,2694.56,UrbanWear,Y
+PRD-1006,Men T-Shirt XXL,T-Shirt,Men,Cotton,Red,XXL,973.81,1580.06,UrbanWear,Y
+PRD-1007,Women T-Shirt XS,T-Shirt,Women,Cotton,Black,XS,1347.21,2252.81,UrbanWear,Y
+PRD-1008,Women T-Shirt S,T-Shirt,Women,Cotton,Blue,S,1735.82,2897.56,TrendLine,Y
+PRD-1009,Women T-Shirt M,T-Shirt,Women,Cotton,Beige,M,445.07,924.85,StyleHub,Y
+PRD-1010,Women T-Shirt L,T-Shirt,Women,Cotton,Yellow,L,1510.69,2996.88,FashionX,Y
+PRD-1011,Women T-Shirt XL,T-Shirt,Women,Cotton,Yellow,XL,1759.67,2996.41,StyleHub,Y
+PRD-1012,Women T-Shirt XXL,T-Shirt,Women,Cotton,Navy,XXL,1544.11,2925.8,KidsZone,Y
+PRD-1013,Men Trouser XS,Trouser,Men,Denim,White,XS,588.43,856.54,StyleHub,Y
+PRD-1014,Men Trouser S,Trouser,Men,Denim,Blue,S,1777.83,3705.45,TrendLine,Y
+PRD-1015,Men Trouser M,Trouser,Men,Denim,Navy,M,716.96,1368.35,UrbanWear,Y
+PRD-1016,Men Trouser L,Trouser,Men,Denim,Green,L,855.27,1340.73,FashionX,Y
+PRD-1017,Men Trouser XL,Trouser,Men,Denim,White,XL,1213.7,1865.35,UrbanWear,Y
+PRD-1018,Men Trouser XXL,Trouser,Men,Denim,Yellow,XXL,993.39,1605.28,UrbanWear,Y
+PRD-1019,Women Trouser XS,Trouser,Women,Polyester,Red,XS,1326.92,2752.41,UrbanWear,Y
+PRD-1020,Women Trouser S,Trouser,Women,Polyester,Grey,S,1532.7,3132.89,StyleHub,Y
+PRD-1021,Women Trouser M,Trouser,Women,Polyester,Beige,M,399.28,850.67,StyleHub,Y
+PRD-1022,Women Trouser L,Trouser,Women,Polyester,Pink,L,618.94,1113.71,UrbanWear,Y
+PRD-1023,Women Trouser XL,Trouser,Women,Polyester,Yellow,XL,697.32,1113.83,KidsZone,Y
+PRD-1024,Women Trouser XXL,Trouser,Women,Polyester,Beige,XXL,694.11,1296.37,TrendLine,Y
+PRD-1025,Men Jacket XS,Jacket,Men,Wool,Black,XS,842.99,1852.77,KidsZone,Y
+PRD-1026,Men Jacket S,Jacket,Men,Wool,Blue,S,1040.27,2085.35,UrbanWear,Y
+PRD-1027,Men Jacket M,Jacket,Men,Wool,Grey,M,1241.17,2524.12,KidsZone,Y
+PRD-1028,Men Jacket L,Jacket,Men,Wool,Pink,L,395.29,674.09,KidsZone,Y
+PRD-1029,Men Jacket XL,Jacket,Men,Wool,Red,XL,677.12,1247.65,FashionX,Y
+PRD-1030,Men Jacket XXL,Jacket,Men,Wool,Green,XXL,1322.57,2419.74,StyleHub,Y
+PRD-1031,Women Jacket XS,Jacket,Women,Wool,Pink,XS,467.33,816.81,FashionX,Y
+PRD-1032,Women Jacket S,Jacket,Women,Wool,Green,S,1730.72,3635.69,KidsZone,Y
+PRD-1033,Women Jacket M,Jacket,Women,Wool,Blue,M,1442.94,2606.16,StyleHub,Y
+PRD-1034,Women Jacket L,Jacket,Women,Wool,White,L,1562.5,2822.08,UrbanWear,Y
+PRD-1035,Women Jacket XL,Jacket,Women,Wool,Yellow,XL,860.87,1316.48,FashionX,Y
+PRD-1036,Women Jacket XXL,Jacket,Women,Wool,Blue,XXL,1198.42,2146.23,StyleHub,Y
+PRD-1037,Women Dress XS,Dress,Women,Chiffon,Green,XS,1618.08,3341.87,UrbanWear,Y
+PRD-1038,Women Dress S,Dress,Women,Chiffon,Blue,S,386.89,813.4,FashionX,Y
+PRD-1039,Women Dress M,Dress,Women,Chiffon,Yellow,M,1397.86,2869.55,UrbanWear,Y
+PRD-1040,Women Dress L,Dress,Women,Chiffon,Yellow,L,492.59,876.92,UrbanWear,Y
+PRD-1041,Women Dress XL,Dress,Women,Chiffon,Grey,XL,697.58,1463.49,UrbanWear,Y
+PRD-1042,Women Dress XXL,Dress,Women,Chiffon,White,XXL,1693.37,3393.87,StyleHub,Y
+PRD-1043,Men Shorts XS,Shorts,Men,Cotton,Navy,XS,898.49,1740.69,TrendLine,Y
+PRD-1044,Men Shorts S,Shorts,Men,Cotton,White,S,1649.42,2904.94,UrbanWear,Y
+PRD-1045,Men Shorts M,Shorts,Men,Cotton,Yellow,M,396.04,561.12,UrbanWear,Y
+PRD-1046,Men Shorts L,Shorts,Men,Cotton,Red,L,1182.66,1662.53,UrbanWear,Y
+PRD-1047,Men Shorts XL,Shorts,Men,Cotton,Navy,XL,401.1,571.62,FashionX,Y
+PRD-1048,Men Shorts XXL,Shorts,Men,Cotton,Pink,XXL,1071.23,1738.37,UrbanWear,Y
+PRD-1049,Men Hoodie XS,Hoodie,Men,Fleece,Beige,XS,1108.85,2194.06,KidsZone,Y
+PRD-1050,Men Hoodie S,Hoodie,Men,Fleece,Grey,S,1009.01,2045.97,UrbanWear,Y
+PRD-1051,Men Hoodie M,Hoodie,Men,Fleece,Navy,M,441.49,850.83,TrendLine,Y
+PRD-1052,Men Hoodie L,Hoodie,Men,Fleece,Red,L,916.65,1916.78,FashionX,Y
+PRD-1053,Men Hoodie XL,Hoodie,Men,Fleece,Blue,XL,390.92,775.03,UrbanWear,Y
+PRD-1054,Men Hoodie XXL,Hoodie,Men,Fleece,Black,XXL,587.39,1074.35,TrendLine,Y
+PRD-1055,Women Hoodie XS,Hoodie,Women,Fleece,Blue,XS,575.23,1018.22,TrendLine,Y
+PRD-1056,Women Hoodie S,Hoodie,Women,Fleece,Blue,S,1512.03,3152.24,FashionX,Y
+PRD-1057,Women Hoodie M,Hoodie,Women,Fleece,Red,M,1278.22,2342.3,FashionX,Y
+PRD-1058,Women Hoodie L,Hoodie,Women,Fleece,Black,L,1689.55,3512.5,TrendLine,Y
+PRD-1059,Women Hoodie XL,Hoodie,Women,Fleece,Grey,XL,1028.46,1615.71,FashionX,Y
+PRD-1060,Women Hoodie XXL,Hoodie,Women,Fleece,Grey,XXL,546.96,766.69,StyleHub,Y
+PRD-1061,Kids Kids Shirt XS,Kids Shirt,Kids,Cotton,Green,XS,1689.78,3427.05,TrendLine,Y
+PRD-1062,Kids Kids Shirt S,Kids Shirt,Kids,Cotton,Yellow,S,1344.89,2668.81,TrendLine,Y
+PRD-1063,Kids Kids Shirt M,Kids Shirt,Kids,Cotton,Red,M,532.2,871.41,KidsZone,Y
+PRD-1064,Kids Kids Shirt L,Kids Shirt,Kids,Cotton,Navy,L,1403.61,2033.5,FashionX,Y
+PRD-1065,Kids Kids Shirt XL,Kids Shirt,Kids,Cotton,Yellow,XL,375.21,668.41,UrbanWear,Y
+PRD-1066,Kids Kids Shirt XXL,Kids Shirt,Kids,Cotton,Black,XXL,385.32,695.99,FashionX,Y
+PRD-1067,Kids Kids Dress XS,Kids Dress,Kids,Polyester,White,XS,1192.55,2313.75,TrendLine,Y
+PRD-1068,Kids Kids Dress S,Kids Dress,Kids,Polyester,White,S,479.83,1013.51,KidsZone,Y
+PRD-1069,Kids Kids Dress M,Kids Dress,Kids,Polyester,Grey,M,1191.78,2259.03,KidsZone,Y
+PRD-1070,Kids Kids Dress L,Kids Dress,Kids,Polyester,Green,L,1147.84,1897.49,UrbanWear,Y
+PRD-1071,Kids Kids Dress XL,Kids Dress,Kids,Polyester,Green,XL,1304.59,2154.33,TrendLine,Y
+PRD-1072,Kids Kids Dress XXL,Kids Dress,Kids,Polyester,Pink,XXL,496.32,951.15,StyleHub,Y
